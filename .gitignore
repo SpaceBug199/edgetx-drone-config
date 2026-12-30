@@ -1,0 +1,8 @@
+# Never commit raw unblanked backups or temporary files
+*.bak
+*.orig
+*.unblanked
+*.local
+__pycache__/
+*.pyc
+.DS_Store

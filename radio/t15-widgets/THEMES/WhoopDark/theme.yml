@@ -1,0 +1,17 @@
+---
+summary: 
+   name: "WhoopDark"
+   author: "Claude"
+   info: "Matches WhoopTel telemetry screen"
+colors: 
+   PRIMARY1: 0xF0F0F0
+   PRIMARY2: 0x20242C
+   PRIMARY3: 0x2A2F38
+   SECONDARY1: 0x5AA0F5
+   SECONDARY2: 0x3A404C
+   SECONDARY3: 0x101216
+   FOCUS: 0x2F80ED
+   EDIT: 0x2ECC40
+   ACTIVE: 0xC07A00
+   WARNING: 0xFF3B30
+   DISABLED: 0x5A606C
